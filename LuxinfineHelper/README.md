@@ -555,3 +555,6 @@ v2.2.9
 
 v2.3.0
 - Фиксы множества багов с HooksAPI
+
+v2.3.1
+- Поддержка server/world scoped прав в интеграции с LuckPerms
